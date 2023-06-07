@@ -1,1 +1,1 @@
-### Welcome to the LatencyOptimizer wiki!
+# Welcome to the LatencyOptimizer wiki!
